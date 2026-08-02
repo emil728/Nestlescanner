@@ -1,5 +1,3 @@
-# Nestlescanner
-Scans products for nestle affiliation
 # Nestlé Scan
 
 A responsive green nature-themed static website for scanning supermarket barcodes in Europe and checking whether a product is Nestlé-owned, co-owned, affiliated, or independent, plus vegan/vegetarian status.

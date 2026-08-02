@@ -1,0 +1,9 @@
+{
+  "name": "nestle-scan",
+  "version": "1.0.0",
+  "description": "Nature-themed barcode scanner site for Nestlé ownership and dietary info",
+  "private": true,
+  "scripts": {
+    "start": "npx http-server . -c-1"
+  }
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nestlé Scan</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Nature-Friendly Product Scanner</p>
+        <h1>Instant Nestlé Product Checker</h1>
+        <p>Scan European supermarket barcodes and immediately see whether a product is Nestlé-owned, affiliated, or not Nestlé.</p>
+        <div class="hero-features">
+          <span>Fast live scan</span>
+          <span>Potent Nestlé verdict</span>
+          <span>Diet tags only when confirmed</span>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="leaf-glow"></div>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="scanner-panel card">
+        <h2>Live Barcode Scanner</h2>
+        <div class="video-frame">
+          <video id="video" autoplay playsinline muted></video>
+          <div id="cameraOverlay" class="camera-overlay">Camera not active</div>
+        </div>
+        <div class="controls">
+          <button id="startButton" class="button primary">Start Camera</button>
+          <button id="stopButton" class="button secondary" disabled>Stop Camera</button>
+        </div>
+        <p id="scannerStatus" class="status">Ready to scan. Allow camera access when prompted.</p>
+      </section>
+
+      <section class="manual-panel card">
+        <h2>Manual Barcode Lookup</h2>
+        <p>Type or paste a European barcode if camera scanning is unavailable.</p>
+        <div class="manual-input">
+          <input id="barcodeInput" type="text" placeholder="Enter barcode, e.g. 7613035120141" />
+          <button id="lookupButton" class="button primary">Lookup</button>
+        </div>
+      </section>
+
+      <section class="result-panel card">
+        <h2>Product Result</h2>
+        <div id="resultContainer" class="result-container empty">
+          <p><strong>Scan a product or enter a barcode</strong> to see whether the brand is Nestlé-owned, co-owned, affiliated, and whether it is vegan, vegetarian, or neither.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Built as a nature-inspired product scan demo. Update the database in <code>main.js</code> for more products.</p>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@zxing/library@0.19.1/umd/index.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
